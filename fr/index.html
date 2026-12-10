@@ -1,0 +1,668 @@
+
+
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <title>RISM - Répertoire International des Sources Musicales</title>
+    <link rel="stylesheet" href="/assets/css/app.css">
+    <link rel="shortcut icon" type="image/png" href=" /images/favicon.png"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-social@1/bin/bulma-social.min.css">
+
+    <script src="/assets/js/app.js" type="text/javascript"></script>
+    <script src="/assets/js/bulma-collapsible.min.js" type="text/javascript"></script>
+
+    <!-- Begin Jekyll SEO tag v2.9.0 -->
+<title>RISM | Répertoire International des Sources Musicales</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="RISM" />
+<meta property="og:locale" content="fr" />
+<meta name="description" content="Répertoire International des Sources Musicales – The organization, founded in Paris in 1952, is the largest and only global operation that documents written musical sources." />
+<meta name="twitter:description" property="og:description" content="Répertoire International des Sources Musicales – The organization, founded in Paris in 1952, is the largest and only global operation that documents written musical sources." />
+<link rel="canonical" href="http://localhost:4000/fr/" />
+<meta property="og:url" content="http://localhost:4000/" />
+<meta property="og:site_name" content="Répertoire International des Sources Musicales" />
+<meta property="og:image" content="http://localhost:4000/images/logo-square.png" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="http://localhost:4000/images/logo-square.png" />
+<meta name="twitter:title" content="RISM" />
+<meta name="twitter:site" content="@" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"Répertoire International des Sources Musicales – The organization, founded in Paris in 1952, is the largest and only global operation that documents written musical sources.","headline":"RISM","image":"http://localhost:4000/images/logo-square.png","name":"Répertoire International des Sources Musicales","url":"http://localhost:4000/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTLSCZDXYX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-ZTLSCZDXYX');
+    </script>
+    
+</head>
+
+  <body>
+    <div id="wrapper">
+        
+
+<section class="hero is-medium is-primary has-bg-img">
+    <div class="hero-head">
+        <div class="container">
+    
+    <div class="is-pulled-left">
+        <a href="https://github.com/rism-digital/rism.info/tree/staging/home.fr.md" target="_blank" class="src_link">Code</a>
+    </div>
+    
+    <div class="is-pulled-right">
+        
+        
+        <a  href="/index.html">English</a>
+        |&#160;<a  href="/de/index.html">Deutsch</a>
+        |&#160;<a class="disabled" href="/fr/index.html">Français</a>
+        
+    </div>
+</div>
+
+    </div>
+    <div class="hero-body">
+        <div class="hero-body">
+    
+    <div class="container">
+        <div class="level">
+            <div class="level-left ">
+                <a href="/fr/index.html"><img src="/images/logo-large.png" class="mr-20 is-hidden-touch"></a>
+                <img src="/images/logo-medium.png" class="mr-10 is-hidden-desktop is-hidden-mobile">
+            </div>
+            <div class="level-item ml-30">
+                <div>
+                    <div class="columns opac-search">
+                        <div class="column">
+                            <h1 class="is-hidden-mobile">Search in RISM</h1>
+                            <h2 class="is-hidden-tablet">Search in RISM</h2>
+                        </div>
+                    </div>
+                    <div class="columns is-desktop opac-search">
+                        <div class="column is-narrow">
+                            <div class="field is-grouped mr-3">
+                                <div class="field has-addons">
+                                    <div class="control">
+                                        <input id="opac-search-term" class="input is-primary" type="text" placeholder="Search ...">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="column">
+                            <div class="field is-grouped">
+                                <div class="control engine">
+                                    <a class="button is-primary" href="javascript:rism_online()">
+                                        <span>RISM Online</span>
+                                        <span class="icon is-small">
+                                            <i class="unchecked fas" id="rism-online-unchecked"></i>
+                                            <i class="checked fas fa-check" style="display: none;" id="rism-online-checked"></i>
+                                        </span>
+                                    </a>
+                                </div>
+                                <div class="control engine">
+                                    <div class="dropdown is-hoverable">
+                                        <div class="dropdown-trigger">  
+                                            <div class="control">                                        
+                                                <a class="button is-primary" aria-haspopup="true" aria-controls="dropdown-menu4" href="javascript:opac()">
+                                                    <span>RISM Catalog</span>
+                                                    <span class="icon is-small">
+                                                        <i class="unchecked fas" id="opac-unchecked"></i>
+                                                        <i class="checked fas fa-check" style="display: none;" id="opac-checked"></i>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-menu" id="dropdown-menu4">
+                                            <div class="">
+                                                <div class="control">
+                                                    <a class="button is-primary" href="javascript:opac_advanced()">
+                                                        <span class="icon is-small">
+                                                            <i class="fas fa-arrow-right"></i>
+                                                        </span>
+                                                        <span>Advanced search</span>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>
+
+
+<script>
+    // update the checkbox when the page loads
+    window.onload = function() {
+        update_checkboxes();
+    }
+
+    // listen to 'Enter' on the input box
+    document.getElementById("opac-search-term").addEventListener("keyup", function(event) {
+        // Number 13 is the "Enter" key on the keyboard
+        if (event.keyCode === 13) {
+            // Cancel the default action, if needed
+            event.preventDefault();
+            // Trigger the button element with a click
+            search();
+        }
+    });
+
+    // look at the 'search' local storage value
+    // Default search is the opac
+    function update_checkboxes() {
+        var search = localStorage.getItem("search");
+        if (search === "rism-online") {
+            document.getElementById("rism-online-unchecked").style.display = "none";
+            document.getElementById("rism-online-checked").style.display = "block"; 
+            document.getElementById("opac-unchecked").style.display = "block";
+            document.getElementById("opac-checked").style.display = "none"; 
+        }
+        else {
+            document.getElementById("rism-online-unchecked").style.display = "block";
+            document.getElementById("rism-online-checked").style.display = "none"; 
+            document.getElementById("opac-unchecked").style.display = "none";
+            document.getElementById("opac-checked").style.display = "block"; 
+        }
+    }
+
+    // search from the input box - use selected engine
+    function search() {
+        // Retrieve from the local storage - default is the opac
+        var search = localStorage.getItem("search");
+        if (search === "rism-online") rism_online();
+        else opac();
+    }
+
+    function opac() {
+        store_engine("opac");
+        update_checkboxes();
+        var search = document.getElementById("opac-search-term").value;
+        var link = "https://opac.rism.info/metaopac/search?searchCategories%5B0%5D=-1&q=" + search + "&View=rism&Language=fr"
+        window.location.href = link; 
+    }
+
+    function opac_advanced() {
+        store_engine("opac");
+        update_checkboxes();
+        var search = document.getElementById("opac-search-term").value;
+        var link = "https://opac.rism.info/metaopac/start.do?SearchType=2&searchString=" + search + "&View=rism&Language=fr"
+        window.location.href = link; 
+    }
+
+    function rism_online() {
+        store_engine("rism-online");
+        update_checkboxes();
+        var search = document.getElementById("opac-search-term").value;
+        var link = "https://rism.online/search?q=" + search
+        window.location.href = link; 
+    }
+
+    function store_engine(engine) {
+        try {
+            localStorage.setItem("search", engine);
+        } catch (e) {
+            console.warn("Engine selection could not be saved");
+        }
+    }
+
+</script>
+
+
+    </div>
+    <div class="hero-footer">
+        <div class="container">
+    
+    <div class="is-pulled-right">
+        <a href="/fr/search.html">
+            <span class="icon-text">
+                
+                <span>Recherche sur le site</span>
+                <span class="icon">
+                    <i class="fas fa-search"></i>
+                </span>
+            </span>
+        </a>
+    </div>
+    
+</div>
+    </div>
+</section>
+
+        <section class="section">
+            <div class="container">
+
+                <!-- Logo on mobile devices -->
+                <div class="mb-5 is-hidden-tablet">
+                    <img src="/images/logo-medium.png">
+                </div>
+
+                <div class="columns is-multiline is-variable is-8">
+
+                    <!-- Intoduction text with various widths -->
+                    <div class="column is-8-desktop is-9-widescreen is-12-tablet">
+                        <div class="content">
+                            <p>Le Répertoire International des Sources Musicales (RISM) est une organisation internationale à but non lucratif qui vise à documenter de manière exhaustive les sources musicales existantes dans le monde entier : manuscrits, musique imprimée, écrits sur la théorie musicale et livrets, que l’on trouve dans les bibliothèques, les archives, les églises, les écoles et les collections privées. Le RISM a été fondé à Paris en 1952 et est la plus grande et la seule organisation mondiale qui documente les sources musicales écrites. Le RISM enregistre ce qui existe et où l’on peut le trouver.</p>
+
+
+                        </div>
+
+                        <!-- Navigation and side panel on tablet and smaller -->
+                        <div class="is-hidden-desktop mb-5">
+                            <div class="content">
+                                <div class="columns is-multiline is-variable">
+                                    <div class="column is-one-third">
+                                        
+
+
+<div style="flex-direction: column; display: flex;">
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/editorial-network.html" class="navbar-item is-expanded" >Editorial Network</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/digital-center.html" class="navbar-item is-expanded" >Digital Center</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/consortium.html" class="navbar-item is-expanded" >Consortium</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/working-groups.html" class="navbar-item is-expanded" >Groupes de travail</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/community.html" class="navbar-item is-expanded" >Communauté</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/publications.html" class="navbar-item is-expanded" >Publications</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/contact.html" class="navbar-item is-expanded" >CONTACT</a>
+    </div>
+    
+</div>
+
+                                    </div>
+                                    <div class="column is-two-thirds">
+                                        
+
+
+
+
+
+
+<aside class="menu">
+
+    <h1 class="">Organisation</h1>
+    <ul class="menu-list">
+        
+        <li>
+            <a href="http://localhost:4000/fr/organization/structure.html" class=" ">Structure</a>
+            
+        </li>
+        
+        <li>
+            <a href="http://localhost:4000/fr/organization/the-association.html" class=" ">Associations</a>
+            
+        </li>
+        
+        <li>
+            <a href="http://localhost:4000/fr/organization/project-history.html" class=" ">Historique du Projet</a>
+            
+        </li>
+            
+    </ul>
+
+</aside>
+                                    </div>
+                                    <div class="column is-two-thirds">
+                                        <div >
+    
+    
+<article class="notification is-warning is-light">
+    <p class="has-text-weight-semibold">Upcoming events</p>
+    <p>IAML Deutschland conference in Frankfurt am Main, Germany, 17-20 September 2024. <a href="https://iaml-deutschland.info/">Details here</a></p>
+</article>
+
+<h2 id="sigles-de-bibliothèques">Sigles de bibliothèques</h2>
+
+<p><a href="/fr/community/sigla.html">Chercher</a> par sigle pour les bibliothèques, archives et collections possédant des fonds musicaux historiques</p>
+
+<h2 id="pour-le-bibliothèques">Pour le bibliothèques</h2>
+
+<p>Bibliotécaires, <a href="/fr/community/rism-for-librarians.html">trouvez ici</a> ce que le RISM vous offre</p>
+
+<h2 id="muscat">Muscat</h2>
+
+<p><a href="/fr/community/muscat.html">Tout sur Muscat</a>, Le programme spécialisé du RISM pour le catalogage des sources musicales</p>
+
+</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- News -->
+                        
+                        <div class="content">
+                            
+
+
+<h1>Actualité</h1>
+
+<div class="columns is-multiline is-variable">
+    
+    <div class="column is-12">
+        
+
+
+<div class="columns news">
+    <div class="column">
+        
+        <a href="/fr/library_collections/2026/11/12/Schwarzenberg.html"><img src="/images/news/2026-11/Weber_Missa.jpg"></a>
+        
+    </div>
+    <div class="column is-four-fifths">
+        <h4 class="has-text-weight-semibold mb-1">
+            <a href="/fr/library_collections/2026/11/12/Schwarzenberg.html">Church and Ballet Music from the Schwarzenberg Music Collection in Český Krumlov</a>
+        </h4>
+        <p class="mb-1">We have received the following from Markéta Valíková (The National Library of the Czech Republic, State Regional Archive in Třeboň). The Český Krumlov Music Collection 1596–2000 is housed at the State Area Archive in Třeboň, the Český Krumlov Château branch (RISM library siglum: CZ-K; RISM Online | RISM Catalog). This...</p>
+        
+        <p><a href="/fr/library_collections/2026/11/12/Schwarzenberg.html">lire plus...</a></p>
+    </div>
+</div>
+
+
+    </div>
+    
+    <div class="column is-12">
+        
+
+
+<div class="columns news">
+    <div class="column">
+        
+        <a href="/fr/events/2026/11/05/valle-riestra.html"><img src="/images/news/2026-11/valle-riestra-first-page-Ollanta.jpg"></a>
+        
+    </div>
+    <div class="column is-four-fifths">
+        <h4 class="has-text-weight-semibold mb-1">
+            <a href="/fr/events/2026/11/05/valle-riestra.html">Peruvian opera and music of the Incas: the legacy of José María Valle-Riestra</a>
+        </h4>
+        <p class="mb-1">We have received the following from Giancarlo Carreño Arce (Universidad Nacional de Música, Lima, Peru). (Spanish translation at the bottom of the article) November 9, 2026 marks the 168th birthday of José María Valle-Riestra, who is considered one of the most important composers in Peruvian history. He was among the...</p>
+        
+        <p><a href="/fr/events/2026/11/05/valle-riestra.html">lire plus...</a></p>
+    </div>
+</div>
+
+
+    </div>
+    
+    <div class="column is-12">
+        
+
+
+<div class="columns news">
+    <div class="column">
+        
+        <a href="/fr/events/2026/10/29/conference-on-watermarks.html"><img src="/images/news/2026-10/Ochsenkopf.jpg"></a>
+        
+    </div>
+    <div class="column is-four-fifths">
+        <h4 class="has-text-weight-semibold mb-1">
+            <a href="/fr/events/2026/10/29/conference-on-watermarks.html">9th International Conference on Watermarks in Digital Collections at the Bavarian State Library</a>
+        </h4>
+        <p class="mb-1">From 15 to 17 October 2026, experts in the humanities, information technology, and materials science met at the Bavarian State Library for this year’s Bernstein Conference, the 9th International Conference on Watermarks in Digital Collections. One of the inspirations for this conference was the approaching completion of a project funded...</p>
+        
+        <p><a href="/fr/events/2026/10/29/conference-on-watermarks.html">lire plus...</a></p>
+    </div>
+</div>
+
+
+    </div>
+    
+    <div class="column is-12">
+        
+
+
+<div class="columns news">
+    <div class="column">
+        
+        <a href="/fr/library_collections/2026/10/22/Eliza-Hamilton-Dunlop.html"><img src="/images/news/2026-10/dunlop-irish-volunteers-cover_small.jpg"></a>
+        
+    </div>
+    <div class="column is-four-fifths">
+        <h4 class="has-text-weight-semibold mb-1">
+            <a href="/fr/library_collections/2026/10/22/Eliza-Hamilton-Dunlop.html">Eliza Hamilton Dunlop and Early Music Printing in Australia</a>
+        </h4>
+        <p class="mb-1">Anonymous pieces present their own set of bibliographic challenges, and recently we stumbled upon one song with a trio of unknowns: no composer, an unidentified poet, and an unfamiliar publisher. The song was “The Irish volunteers,” published in Sydney, Australia (RISM ID no. 990071461; RISM Online | RISM Catalog). Given...</p>
+        
+        <p><a href="/fr/library_collections/2026/10/22/Eliza-Hamilton-Dunlop.html">lire plus...</a></p>
+    </div>
+</div>
+
+
+    </div>
+    
+    <div class="column is-12">
+        
+
+
+<div class="columns news">
+    <div class="column">
+        
+        <a href="/fr/new_publications/2026/10/15/Hasse-Catalog.html"><img src="/images/news/2026-10/Hasse-Titel2_small.jpg"></a>
+        
+    </div>
+    <div class="column is-four-fifths">
+        <h4 class="has-text-weight-semibold mb-1">
+            <a href="/fr/new_publications/2026/10/15/Hasse-Catalog.html">New Catalog of Johann Adolf Hasse's Instrumental Works</a>
+        </h4>
+        <p class="mb-1">Wolfgang Hochstein – familiar to connoisseurs of 18th-century music as the author of the standard catalog of Niccolò Jommelli’s sacred compositions – has created yet another indispensable and long-overdue reference work: a thematic catalog of the instrumental works attributed to Johann Adolf Hasse (Thematisch-systematisches Verzeichnis der unter dem Namen von...</p>
+        
+        <p><a href="/fr/new_publications/2026/10/15/Hasse-Catalog.html">lire plus...</a></p>
+    </div>
+</div>
+
+
+    </div>
+    
+</div>
+
+<a class="latest-posts-link" href="/fr/news-archive/all">Toutes les actualités</a>
+
+                        </div>
+                        
+                    </div>
+
+                    <!-- Navigation and side panel on desktop and larger -->
+                    <div class="column is-4-desktop is-3-widescreen is-hidden-touch side-content">
+                        <div class="content">
+                            
+
+
+<div style="flex-direction: column; display: flex;">
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/editorial-network.html" class="navbar-item is-expanded" >Editorial Network</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/digital-center.html" class="navbar-item is-expanded" >Digital Center</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/consortium.html" class="navbar-item is-expanded" >Consortium</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/working-groups.html" class="navbar-item is-expanded" >Groupes de travail</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/community.html" class="navbar-item is-expanded" >Communauté</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/publications.html" class="navbar-item is-expanded" >Publications</a>
+    </div>
+    
+    <div class="sidenavbar is-primary">
+        <a href="/fr/contact.html" class="navbar-item is-expanded" >CONTACT</a>
+    </div>
+    
+</div>
+
+                        </div>
+                        
+
+
+
+
+
+
+<aside class="menu">
+
+    <h1 class="">Organisation</h1>
+    <ul class="menu-list">
+        
+        <li>
+            <a href="http://localhost:4000/fr/organization/structure.html" class=" ">Structure</a>
+            
+        </li>
+        
+        <li>
+            <a href="http://localhost:4000/fr/organization/the-association.html" class=" ">Associations</a>
+            
+        </li>
+        
+        <li>
+            <a href="http://localhost:4000/fr/organization/project-history.html" class=" ">Historique du Projet</a>
+            
+        </li>
+            
+    </ul>
+
+</aside>
+                        <div class="content">
+                            <div class="pt-4">
+    
+    
+<article class="notification is-warning is-light">
+    <p class="has-text-weight-semibold">Upcoming events</p>
+    <p>IAML Deutschland conference in Frankfurt am Main, Germany, 17-20 September 2024. <a href="https://iaml-deutschland.info/">Details here</a></p>
+</article>
+
+<h2 id="sigles-de-bibliothèques">Sigles de bibliothèques</h2>
+
+<p><a href="/fr/community/sigla.html">Chercher</a> par sigle pour les bibliothèques, archives et collections possédant des fonds musicaux historiques</p>
+
+<h2 id="pour-le-bibliothèques">Pour le bibliothèques</h2>
+
+<p>Bibliotécaires, <a href="/fr/community/rism-for-librarians.html">trouvez ici</a> ce que le RISM vous offre</p>
+
+<h2 id="muscat">Muscat</h2>
+
+<p><a href="/fr/community/muscat.html">Tout sur Muscat</a>, Le programme spécialisé du RISM pour le catalogage des sources musicales</p>
+
+</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer class="footer">
+    <div class="container">
+        <div class="columns is-desktop">
+            <div class="column">
+                <div class="columns">
+                    <div class="column is-narrow">
+                        
+<div>
+    <p>Follow RISM:</p>
+    
+    <a class="button is-small is-facebook mr-2" href="https://www.facebook.com/RISM.info/" target="_blank">
+        <span class="icon"><i class="fab fa-facebook"></i></span>
+    </a>
+    
+    
+    <a class="button is-small is-twitter mr-2" href="https://twitter.com/RISM_music" target="_blank">
+        <span class="icon"><i class="fab fa-twitter"></i></span>
+    </a>
+    
+    
+    <a class="button is-small is-youtube mr-2" href="https://www.youtube.com/channel/UCWLRkiqVuq8BrYbCArubi_w" target="_blank">
+        <span class="icon"><i class="fab fa-youtube"></i></span>
+    </a>
+    
+</div>
+
+                    </div>
+                    <div class="column">
+                        <div class="columns">
+    <div class="column">
+        <div>
+            Hosted by the <a href="https://rism.digital">RISM Digital Center</a> in Bern
+        </div>
+        <div>
+            <a href="/fr/service/impressum.html">Impressum</a> |
+            <a href="/fr/service/privacy-policy.html">Privacy policy</a> |
+            <a href="/fr/service/faq.html">FAQ</a> |
+            <a href="/fr/contact.html">Contact</a> |
+            <a href="/fr/service/feedback.html">Feedback</a> |
+            <a href="/fr/feed.xml">RSS Feed</a>
+        </div>
+    </div>
+</div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="column">
+                <div class="columns">
+    
+    <div class="column">
+        <a href="https://www.musicology.org/" target="_blank"><img src="/images/footer/logo_ims.png"></a>
+    </div>
+    
+    <div class="column">
+        <a href="https://www.iaml.info/" target="_blank"><img src="/images/footer/logo_iaml.png"></a>
+    </div>
+    
+    <div class="column">
+        <a href="http://www.adwmainz.de/" target="_blank"><img src="/images/footer/logo_akademie.png"></a>
+    </div>
+    
+</div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+  </body>
+</html>
